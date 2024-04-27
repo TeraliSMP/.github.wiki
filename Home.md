@@ -1,5 +1,5 @@
 # <span style="color:DarkSeaGreen"><b>TeraliSMP @</b><span> `terali.ddns.net`
-<href><b><font style="font-size:16pt; color:DarkSeaGreen;">Version 1.0.0</span></font></b>
+<href><b><font style="font-size:16pt; color:DarkSeaGreen;">Version 1.0.2</span></font></b>
 > Terralith without the 'r' and the "th"
 
 - [Getting Started](https://github.com/TeraliSMP/.github/wiki/Getting-Started)
